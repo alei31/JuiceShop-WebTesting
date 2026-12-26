@@ -1,0 +1,19 @@
+# 被测系统与本地运行环境（不入库存放）
+/juice-shop/
+/downloads/
+/logs/
+
+# 通用运行产物
+node_modules/
+*.log
+
+# Python 自动化（Day 7 起）
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
+
+# 系统文件
+Thumbs.db
+.DS_Store
