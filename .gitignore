@@ -13,7 +13,12 @@ __pycache__/
 .pytest_cache/
 venv/
 .venv/
+scripts/
 
 # 系统文件
 Thumbs.db
 .DS_Store
+
+#开关脚本
+start-juice-shop.ps1
+stop-juice-shop.ps1
