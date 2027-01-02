@@ -2,7 +2,8 @@
 /juice-shop/
 /downloads/
 /logs/
-*.md
+Web测试小项目_两周执行清单.md
+AGENTS.md
 
 # 通用运行产物
 node_modules/
