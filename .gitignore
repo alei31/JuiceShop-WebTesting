@@ -2,6 +2,7 @@
 /juice-shop/
 /downloads/
 /logs/
+*.md
 
 # 通用运行产物
 node_modules/
